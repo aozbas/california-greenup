@@ -113,14 +113,8 @@ svg.tl .tick { fill: var(--muted); font-size: 11px; }
 .about { font-size: 14px; color: var(--muted); margin-top: 14px; margin-bottom: 28px; }
 .about summary { cursor: pointer; font-weight: 600; color: var(--ink); }
 .about ul { margin: 10px 0 0; padding-left: 20px; max-width: 980px; } .about li { margin: 4px 0; }
-.writeup { margin-bottom: 14px; padding: 18px 20px; }
-.writeup h2 { font-size: 20px; }
-.writeup h3 { margin: 16px 0 4px; font-size: 16px; }
-.writeup p { margin: 6px 0; max-width: 820px; font-size: 15px; line-height: 1.55; }
-.writeup h4 { margin: 14px 0 2px; font-size: 15px; }
-.writeup ul { margin: 6px 0; padding-left: 22px; max-width: 800px; font-size: 15px; line-height: 1.55; }
 .credits { margin-bottom: 28px; font-size: 13px; color: var(--muted); }
-.about, .writeup, .credits { width: min(1444px, 100% - 56px); margin-left: auto; margin-right: auto; }
+.about, .credits { width: min(1444px, 100% - 56px); margin-left: auto; margin-right: auto; }
 
 .tip { position: fixed; z-index: 10; display: none; pointer-events: none; background: rgba(28,43,34,.95); color: #fff; padding: 7px 10px; border-radius: 6px; font-size: 12.5px; line-height: 1.45; box-shadow: 0 4px 14px rgba(0,0,0,.25); max-width: 260px; }
 .tip .muted { color: #b9c4bc; }
@@ -237,7 +231,7 @@ svg.schart { width: 100%; height: auto; display: block; overflow: visible; }
 }
 @media (max-width: 760px) {
   .top, .grid { padding-left: 14px; padding-right: 14px; }
-  .about, .writeup, .credits { width: calc(100% - 28px); }
+  .about, .credits { width: calc(100% - 28px); }
   .mapcard, .rightcol { flex-basis: 100%; min-width: 0; }
   .regions { grid-template-columns: 1fr; }
   .nowdate { margin-left: 0; text-align: left; }
